@@ -1,0 +1,41 @@
+BEGIN
+CREATE SCHEMA
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+COMMIT
+ order_rows | unique_orders 
+------------+---------------
+      99441 |         99441
+(1 row)
+
+ delivered_orders |  total_gmv  |  aov   
+------------------+-------------+--------
+            96478 | 13221498.11 | 137.04
+(1 row)
+
+ item_rows | unique_items 
+-----------+--------------
+    112650 |       112650
+(1 row)
+
+ category_gmv 
+--------------
+  13221498.11
+(1 row)
+
+ customer_gmv 
+--------------
+  13221498.11
+(1 row)
+
+ seller_gmv  
+-------------
+ 13221498.11
+(1 row)
+

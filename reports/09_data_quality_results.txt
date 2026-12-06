@@ -1,0 +1,69 @@
+      table_name      | row_count 
+----------------------+-----------
+ category_translation |        71
+ sellers              |      3095
+ products             |     32951
+ payments             |    103886
+ customers            |     99441
+ orders               |     99441
+ order_items          |    112650
+ reviews              |     99224
+ geolocation          |   1000163
+(9 rows)
+
+        check_name         | duplicate_count 
+---------------------------+-----------------
+ orders.order_id           |               0
+ customers.customer_id     |               0
+ payments composite key    |               0
+ reviews composite key     |               0
+ order_items composite key |               0
+(5 rows)
+
+               check_name               | affected_rows 
+----------------------------------------+---------------
+ Products without physical dimensions   |             2
+ Products without category              |           610
+ Delivered orders without delivery date |             8
+ Reviews without comment                |         58256
+(4 rows)
+
+           check_name           | affected_orders 
+--------------------------------+-----------------
+ Orders without reviews         |             768
+ Orders without payments        |               1
+ Delivered orders without items |               0
+(3 rows)
+
+            check_name            | affected_rows 
+----------------------------------+---------------
+ Delivery before purchase         |             0
+ Delivery before carrier handover |            23
+ Carrier handover before approval |          1359
+ Negative item price              |             0
+ Approval before purchase         |             0
+ Negative freight value           |             0
+ Invalid review score             |             0
+(7 rows)
+
+ reviewed_orders | orders_with_multiple_reviews | max_reviews_per_order 
+-----------------+------------------------------+-----------------------
+           98673 |                          547 |                     3
+(1 row)
+
+             product_category_name             | products_count 
+-----------------------------------------------+----------------
+ portateis_cozinha_e_preparadores_de_alimentos |             10
+ pc_gamer                                      |              3
+(2 rows)
+
+ compared_orders | mismatched_orders | avg_absolute_difference | max_absolute_difference 
+-----------------+-------------------+-------------------------+-------------------------
+           96477 |               299 |                    0.03 |                  182.81
+(1 row)
+
+ total_rows | unique_zip_prefixes | exact_duplicate_rows 
+------------+---------------------+----------------------
+    1000163 |               19015 |               261831
+(1 row)
+

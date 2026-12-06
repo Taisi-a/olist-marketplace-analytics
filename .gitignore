@@ -1,0 +1,17 @@
+data/raw/
+data/processed/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/
+data/processed/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.vscode/
+.idea/
